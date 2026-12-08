@@ -1,29 +1,32 @@
 # SI-AI
 
-Персональная система саморазвития с ИИ-ассистентом, который управляет приложением через единый слой действий — с уровнями автономии, журналом аудита и отменой.
+Персональная система саморазвития с ИИ-ассистентом. Ассистент управляет приложением через единый слой действий — с уровнями автономии, журналом аудита и отменой. Приложение работает и без ИИ: «умный автопилот».
 
-> **Статус: Фаза 0 — архитектурная консультация.** Кода приложения нет. Разработка начнётся после письменного утверждения архитектуры Владельцем.
+> **Статус: Фаза 0 — архитектурная консультация.** Кода приложения нет. Архитектура (версия 2, local-first) ждёт решений Владельца по нескольким карточкам и письменного утверждения.
 
-## Документы Фазы 0
+## Главные документы
 
 | Документ | Содержание |
 |---|---|
-| [docs/phase-0/PHASE-0-REPORT.md](docs/phase-0/PHASE-0-REPORT.md) | Сводный отчёт: понимание продукта, риски, варианты, рекомендации, решения на утверждение |
-| [docs/phase-0/QUESTIONNAIRE.md](docs/phase-0/QUESTIONNAIRE.md) | Анкета Владельцу |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Предлагаемая архитектура и стек |
-| [docs/research/telegram-platform-review.md](docs/research/telegram-platform-review.md) | Исследование Telegram (Bot API 10.5, Mini Apps, Business, Stars, условия) |
-| [docs/research/infrastructure-costs.md](docs/research/infrastructure-costs.md) | Хостинг, ИИ, стоимость на 1 / 100 / 1 000 пользователей |
-| [docs/adr/](docs/adr/) | Architecture Decision Records |
-| [docs/security/telegram-data-flow.md](docs/security/telegram-data-flow.md) | Потоки данных, согласия, хранение |
-| [docs/legal/planner-originality.md](docs/legal/planner-originality.md) | Журнал независимой разработки недельного планировщика |
-| [docs/legal/questions-for-ip-counsel.md](docs/legal/questions-for-ip-counsel.md) | Вопросы специалисту по ИС |
-| [docs/RISK_REGISTER.md](docs/RISK_REGISTER.md) | Риски и пункты «ПРОВЕРИТЬ» |
+| [PROJECT_STATE.md](PROJECT_STATE.md) | Где мы, принятые решения, что ждёт решения |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Архитектура v2: local-first, одно ядро, схема, потоки, стек |
+| [docs/adr/](docs/adr/) | Решения (ADR) и карточки решений |
+| [docs/AUTOPILOT.md](docs/AUTOPILOT.md) | Что работает без ИИ (матрица) |
+| [docs/phase-1/PHASE-1-PLAN.md](docs/phase-1/PHASE-1-PLAN.md) | План первой фазы разработки |
 | [docs/ROADMAP.md](docs/ROADMAP.md) | Дорожная карта |
-| [PROJECT_STATE.md](PROJECT_STATE.md) · [BACKLOG.md](BACKLOG.md) | Состояние проекта и идеи вне текущей фазы |
+| [docs/RISK_REGISTER.md](docs/RISK_REGISTER.md) | Риски и пункты «ПРОВЕРИТЬ» |
+| [BACKLOG.md](BACKLOG.md) | Идеи вне текущей фазы |
+
+**Материалы Фазы 0** (исторические, состояние на 2026-12-04):
+- [отчёт](docs/phase-0/PHASE-0-REPORT.md);
+- [анкета](docs/phase-0/QUESTIONNAIRE.md);
+- исследования [Telegram](docs/research/telegram-platform-review.md) и [стоимости](docs/research/infrastructure-costs.md);
+- [потоки данных Telegram](docs/security/telegram-data-flow.md);
+- [журнал оригинальности планировщика](docs/legal/planner-originality.md) и [вопросы юристу](docs/legal/questions-for-ip-counsel.md).
 
 ## Лицензия
 
-Лицензия ещё не выбрана (решение Фазы 0). Пока в репозитории нет файла LICENSE, все права защищены по умолчанию.
+Лицензия ещё не выбрана (карточка `docs/adr/license.md`). Пока в репозитории нет файла LICENSE, все права защищены по умолчанию.
 
 ## Оговорка
 
